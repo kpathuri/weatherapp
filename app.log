@@ -1,0 +1,39 @@
+nohup: ignoring input
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.1)
+
+2026-01-07T23:56:36.863-06:00  INFO 4114320 --- [weatherapp] [           main] com.weather.WeatherappApplication        : Starting WeatherappApplication v0.0.1-SNAPSHOT using Java 25.0.1 with PID 4114320 (/home/koti/VSWorkSpace/weatherapp/target/weatherapp-0.0.1-SNAPSHOT.jar started by koti in /home/koti/VSWorkSpace/weatherapp)
+2026-01-07T23:56:36.869-06:00  INFO 4114320 --- [weatherapp] [           main] com.weather.WeatherappApplication        : No active profile set, falling back to 1 default profile: "default"
+2026-01-07T23:56:37.864-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-01-07T23:56:37.876-06:00  INFO 4114320 --- [weatherapp] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-07T23:56:37.876-06:00  INFO 4114320 --- [weatherapp] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-07T23:56:37.898-06:00  INFO 4114320 --- [weatherapp] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 972 ms
+2026-01-07T23:56:38.320-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2026-01-07T23:56:38.320-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2026-01-07T23:56:38.321-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2026-01-07T23:56:38.322-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2026-01-07T23:56:38.398-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-01-07T23:56:38.813-06:00  INFO 4114320 --- [weatherapp] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-01-07T23:56:38.824-06:00  INFO 4114320 --- [weatherapp] [           main] com.weather.WeatherappApplication        : Started WeatherappApplication in 2.403 seconds (process running for 2.946)
+2026-01-07T23:56:38.830-06:00  INFO 4114320 --- [weatherapp] [           main] c.w.w.mcp.McpWeatherConfiguration        : McpWeatherConfiguration.onApplicationReady called; mcpAsyncServer present=true
+2026-01-07T23:56:38.832-06:00  INFO 4114320 --- [weatherapp] [           main] c.w.w.mcp.McpWeatherConfiguration        : Creating resource spec for weather/current/{q}
+2026-01-07T23:56:38.840-06:00  INFO 4114320 --- [weatherapp] [           main] c.w.w.mcp.McpWeatherConfiguration        : MCP resource weather/current/{q} registered
+2026-01-07T23:56:54.863-06:00  INFO 4114320 --- [weatherapp] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-07T23:56:54.863-06:00  INFO 4114320 --- [weatherapp] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-07T23:56:54.864-06:00  INFO 4114320 --- [weatherapp] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-01-07T23:56:55.220-06:00  INFO 4114320 --- [weatherapp] [nio-8080-exec-3] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=Spring AI MCP Client, version=0.3.1]
+2026-01-07T23:56:55.244-06:00  INFO 4114320 --- [weatherapp] [ient-1-Worker-1] i.m.client.McpAsyncClient                : Server response with Protocol: 2024-11-05, Capabilities: ServerCapabilities[completions=CompletionCapabilities[], experimental=null, logging=LoggingCapabilities[], prompts=PromptCapabilities[listChanged=true], resources=ResourceCapabilities[subscribe=false, listChanged=true], tools=ToolCapabilities[listChanged=true]], Info: Implementation[name=mcp-server, version=1.0.0] and Instructions null
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in an unnamed module (jar:nested:/home/koti/VSWorkSpace/weatherapp/target/weatherapp-0.0.1-SNAPSHOT.jar/!BOOT-INF/lib/netty-common-4.2.9.Final.jar!/)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2026-01-07T23:57:28.883-06:00  INFO 4114320 --- [weatherapp] [nio-8080-exec-9] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null], Info: Implementation[name=Spring AI MCP Client, version=0.3.1]
+2026-01-07T23:57:28.895-06:00  INFO 4114320 --- [weatherapp] [ient-2-Worker-2] i.m.client.McpAsyncClient                : Server response with Protocol: 2024-11-05, Capabilities: ServerCapabilities[completions=CompletionCapabilities[], experimental=null, logging=LoggingCapabilities[], prompts=PromptCapabilities[listChanged=true], resources=ResourceCapabilities[subscribe=false, listChanged=true], tools=ToolCapabilities[listChanged=true]], Info: Implementation[name=mcp-server, version=1.0.0] and Instructions null

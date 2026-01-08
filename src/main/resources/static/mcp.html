@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MCP Weather Client</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>MCP Weather Client</h1>
+    <p>Query the weather via the server-side MCP client.</p>
+
+    <form id="searchForm">
+      <input id="q" name="q" type="text" placeholder="City or ZIP (e.g. Paris)" required />
+      <button type="submit">Fetch via MCP</button>
+    </form>
+
+    <div id="result" aria-live="polite"></div>
+
+    <p><a href="/">Back to regular HTTP weather page</a></p>
+  </main>
+
+  <script src="/js/mcp.js"></script>
+</body>
+</html>

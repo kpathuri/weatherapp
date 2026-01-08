@@ -1,0 +1,7 @@
+server:
+  port: 8080
+
+weatherapi:
+  base-url: https://api.weatherapi.com/v1
+  # Default API key (can be overridden with env var WEATHERAPI_KEY)
+  key: ${WEATHERAPI_KEY:1f84a9569911426aa3735126260601}

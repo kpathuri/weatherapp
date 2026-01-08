@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather Checker</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Weather Checker</h1>
+    <p>Enter a city name or ZIP/postal code to check the current weather.</p>
+
+    <p><a href="/mcp.html">Or query via the MCP client page</a></p>
+
+    <form id="searchForm">
+      <input id="q" name="q" type="text" placeholder="City or ZIP (e.g. London, 94103)" required />
+      <button type="submit">Check</button>
+    </form>
+
+    <div id="result" aria-live="polite"></div>
+  </main>
+
+  <script src="/js/weather.js"></script>
+</body>
+</html>
