@@ -1,3 +1,4 @@
+
 package com.weather.weatherapp.repository;
 
 import com.weather.weatherapp.entity.WeatherRecord;
